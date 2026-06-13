@@ -1,5 +1,5 @@
-import { SignRequest } from "./evm/types";
-import { errorString } from "./error";
+import { SignRequest } from "./evm/types.js";
+import { errorString } from "./error.js";
 
 export interface TxData {
   transaction?: SignRequest;

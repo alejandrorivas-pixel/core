@@ -1,4 +1,4 @@
-import type { MetaTransaction } from "./types";
+import type { MetaTransaction } from "./types.js";
 import {
   type Address,
   encodeFunctionData,
@@ -7,8 +7,8 @@ import {
   parseEther,
   toHex,
 } from "viem";
-import { CHAIN_INFO } from "./constants";
-import { getChainById } from "./chain";
+import { CHAIN_INFO } from "./constants.js";
+import { getChainById } from "./chain.js";
 
 type WrappedAsset = {
   address: Address;

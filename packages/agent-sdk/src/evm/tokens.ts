@@ -1,6 +1,6 @@
 import { isAddress, PublicClient } from "viem";
-import { getTokenInfo } from "./erc20";
-import { type TokenInfo } from "./types";
+import { getTokenInfo } from "./erc20.js";
+import { type TokenInfo } from "./types.js";
 
 type SymbolMapping = Record<string, TokenInfo | undefined>;
 type ChainId = number;

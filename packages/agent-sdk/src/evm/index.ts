@@ -1,14 +1,14 @@
 import { getAddress, isHex, toHex, toBytes, zeroAddress } from "viem";
-import type { SignRequest, MetaTransaction } from "./types";
+import type { SignRequest, MetaTransaction } from "./types.js";
 import type { Address, Hex } from "viem";
 
-export * from "./types";
-export * from "./erc20";
-export * from "./weth";
-export * from "./tokens";
-export * from "./safe";
-export * from "./chain";
-export * from "./client";
+export * from "./types.js";
+export * from "./erc20.js";
+export * from "./weth.js";
+export * from "./tokens.js";
+export * from "./safe.js";
+export * from "./chain.js";
+export * from "./client.js";
 
 export function hexifyValue(value: string): Hex {
   if (isHex(value)) {

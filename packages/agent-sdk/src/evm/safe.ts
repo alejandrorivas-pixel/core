@@ -1,7 +1,7 @@
 import { type Address, checksumAddress, parseUnits } from "viem";
 import { type UserToken, ZerionAPI } from "zerion-sdk";
-import { scientificToDecimal } from "../misc";
-import { getClientForChain } from "./client";
+import { scientificToDecimal } from "../misc.js";
+import { getClientForChain } from "./client.js";
 
 export interface TokenBalance {
   tokenAddress: string | null; // null for native token

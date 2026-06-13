@@ -1,7 +1,7 @@
 import { erc20Abi, PublicClient } from "viem";
 import { encodeFunctionData, type Address } from "viem";
-import type { TokenInfo, MetaTransaction } from "./types";
-import { getClientForChain } from "./client";
+import type { TokenInfo, MetaTransaction } from "./types.js";
+import { getClientForChain } from "./client.js";
 
 const NATIVE_ASSET = "0xEeeeeEeeeEeEeeEeEeEeeEEEeeeeEeeeeeeeEEeE";
 const MAX_APPROVAL = BigInt(

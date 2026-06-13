@@ -1,3 +1,3 @@
-export * from "./params";
-export * from "./response";
-export * from "./schema";
+export * from "./params.js";
+export * from "./response.js";
+export * from "./schema.js";
